@@ -1,0 +1,1 @@
+docker push jeduardovrb/fullcycle-go:tagname
